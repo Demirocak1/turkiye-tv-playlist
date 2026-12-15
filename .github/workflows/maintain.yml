@@ -59,7 +59,7 @@ jobs:
           print("The scheduled check does not verify playback from the Netherlands or on a Toshiba VIDAA device.")
           PY
       - name: Prepare Pages artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: public
           retention-days: 1
@@ -77,4 +77,4 @@ jobs:
     steps:
       - name: Deploy GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

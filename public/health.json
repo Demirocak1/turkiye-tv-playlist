@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-15T22:09:10+00:00",
-  "origin": "Netherlands (local connection)",
+  "checked_at": "2026-12-15T22:11:53+00:00",
+  "origin": "GitHub-hosted runner (country unverified)",
   "published": 20,
   "validated": 20,
-  "retained": 0,
+  "retained": 1,
   "channels": [
     {
       "id": "atv",
@@ -29,9 +29,9 @@
         {
           "url": "https://trkvz-live.ercdn.net/atvavrupahd/atvavrupahd.m3u8",
           "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
-          "status": "access-denied",
-          "detail": "entry manifest returned HTTP 403",
-          "http": 403
+          "status": "authentication-required",
+          "detail": "entry manifest returned HTTP 401",
+          "http": 401
         },
         {
           "url": "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8",
@@ -83,8 +83,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 199,
-          "decoded_audio_samples": 178176
+          "decoded_video_frames": 200,
+          "decoded_audio_samples": 177152
         },
         {
           "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
@@ -106,8 +106,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 199,
-          "decoded_audio_samples": 178176
+          "decoded_video_frames": 200,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -167,7 +167,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 196608
         },
         {
           "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
@@ -189,7 +189,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 196608
         },
         {
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
@@ -212,7 +212,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 99,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 197632
         },
         {
           "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
@@ -235,7 +235,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -281,7 +281,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
@@ -304,7 +304,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         }
       ]
     },
@@ -336,32 +336,16 @@
       "group": "Genel",
       "official": "https://www.kanal7.com/canli-yayin-iframe.php",
       "notes": "Domestic broadcaster feed. Kanal 7 Avrupa is a separate international service.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
       "baseline": "source-unverified-or-restricted",
       "attempts": [
         {
           "url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
           "evidence": "https://www.kanal7.com/canli-yayin-iframe.php",
-          "status": "validated",
-          "manifest_http": 200,
-          "variant_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "High",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "48000"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "status": "authentication-required",
+          "detail": "media segment returned HTTP 401",
+          "http": 401
         },
         {
           "url": "https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8",
@@ -421,7 +405,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://tv2.duhnet.tv/S2/HLS_LIVE/tv2np/playlist.m3u8",
@@ -461,8 +445,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -496,8 +480,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 97,
-          "decoded_audio_samples": 190464
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -531,8 +515,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 94,
-          "decoded_audio_samples": 191488
+          "decoded_video_frames": 96,
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -566,8 +550,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 176128
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -723,7 +707,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         }
       ]
@@ -759,7 +743,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694",
@@ -782,7 +766,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         }
       ]
     },
@@ -815,8 +799,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 176128
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         },
         {
           "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
@@ -838,7 +822,7 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 177152
         }
       ]
@@ -873,7 +857,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
@@ -914,7 +898,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 193536
         }
       ]
@@ -990,8 +974,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 176128
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1062,7 +1046,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 193536
         },
         {
@@ -1085,7 +1069,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1096,15 +1080,14 @@
       "group": "Sinema ve Eğlence",
       "official": "https://www.cine1.com.tr/",
       "notes": "Official live cinema feed. The master itself has a stable URL and handles its own per-play media sessions.",
-      "status": "not-published",
+      "status": "awaiting-netherlands-check",
       "published_url": null,
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
           "evidence": "https://www.cine1.com.tr/",
-          "status": "ffmpeg-short-decode",
-          "detail": "Decoded media did not reach the playback sample threshold",
+          "status": "validated",
           "manifest_http": 200,
           "variant_http": 200,
           "segments_checked": 2,
@@ -1120,7 +1103,9 @@
             "profile": "LC",
             "channels": 2,
             "sample_rate": "48000"
-          }
+          },
+          "decoded_video_frames": 198,
+          "decoded_audio_samples": 193536
         }
       ]
     },
@@ -1154,8 +1139,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 176128
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1189,8 +1174,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 178176
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1224,8 +1209,8 @@
             "channels": 2,
             "sample_rate": "44100"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 176128
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1260,7 +1245,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 193536
+          "decoded_audio_samples": 199680
         }
       ]
     },

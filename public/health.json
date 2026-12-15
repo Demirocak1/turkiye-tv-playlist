@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T22:11:53+00:00",
+  "checked_at": "2026-12-15T22:14:25+00:00",
   "origin": "GitHub-hosted runner (country unverified)",
   "published": 20,
   "validated": 20,
@@ -107,7 +107,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 200,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -211,8 +211,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 197632
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
@@ -515,7 +515,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 96,
+          "decoded_video_frames": 95,
           "decoded_audio_samples": 196608
         }
       ]
@@ -800,7 +800,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         },
         {
           "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
@@ -1104,7 +1104,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 198,
+          "decoded_video_frames": 199,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1210,7 +1210,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1244,7 +1244,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 199680
         }
       ]

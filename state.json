@@ -1,0 +1,195 @@
+{
+  "selections": {
+    "trt-1": {
+      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    },
+    "kanal-d": {
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8"
+    },
+    "star-tv": {
+      "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9"
+    },
+    "kanal-7": {
+      "url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3"
+    },
+    "tv2": {
+      "url": "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd"
+    },
+    "kanal-23": {
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8"
+    },
+    "show-turk": {
+      "url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web"
+    },
+    "kanal-7-avrupa": {
+      "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8"
+    },
+    "trt-turk": {
+      "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+    },
+    "bi-kanal": {
+      "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
+    },
+    "ntv": {
+      "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3"
+    },
+    "trt-haber": {
+      "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
+    },
+    "beyaz-tv": {
+      "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+    },
+    "360-tv": {
+      "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    },
+    "trt-cocuk": {
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    },
+    "tv4": {
+      "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8"
+    },
+    "trt-muzik": {
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+    },
+    "trt-genc": {
+      "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
+    },
+    "trt-diyanet-cocuk": {
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
+    },
+    "kral-pop-tv": {
+      "url": "https://dygvideo.dygdigital.com/live/hls/kralpophd"
+    }
+  },
+  "netherlands_verified": {
+    "trt-1": [
+      "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+      "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    ],
+    "kanal-d": [
+      "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+      "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+      "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
+      "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8"
+    ],
+    "star-tv": [
+      "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
+      "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9"
+    ],
+    "kanal-7": [
+      "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3"
+    ],
+    "tv2": [
+      "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd"
+    ],
+    "kanal-23": [
+      "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8"
+    ],
+    "show-turk": [
+      "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web"
+    ],
+    "kanal-7-avrupa": [
+      "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8"
+    ],
+    "trt-turk": [
+      "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+    ],
+    "bi-kanal": [
+      "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
+    ],
+    "ntv": [
+      "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3",
+      "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694"
+    ],
+    "trt-haber": [
+      "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+      "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
+    ],
+    "beyaz-tv": [
+      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+    ],
+    "360-tv": [
+      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    ],
+    "trt-cocuk": [
+      "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    ],
+    "tv4": [
+      "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+      "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8"
+    ],
+    "trt-muzik": [
+      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+    ],
+    "trt-genc": [
+      "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
+    ],
+    "trt-diyanet-cocuk": [
+      "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
+    ],
+    "kral-pop-tv": [
+      "https://dygvideo.dygdigital.com/live/hls/kralpophd"
+    ]
+  },
+  "baseline": {
+    "atv": {
+      "status": "unverified"
+    },
+    "show-tv": {
+      "status": "unverified"
+    },
+    "trt-1": {
+      "status": "eligible",
+      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    },
+    "trt-2": {
+      "status": "eligible",
+      "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8"
+    },
+    "kanal-d": {
+      "status": "eligible",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8"
+    },
+    "euro-d": {
+      "status": "unverified"
+    },
+    "star-tv": {
+      "status": "unverified"
+    },
+    "now": {
+      "status": "unverified"
+    },
+    "kanal-7": {
+      "status": "unverified"
+    },
+    "a2": {
+      "status": "unverified"
+    },
+    "tv2": {
+      "status": "unverified"
+    },
+    "kanal-23": {
+      "status": "eligible",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8"
+    },
+    "trt-spor": {
+      "status": "unverified"
+    },
+    "trt-spor-yildiz": {
+      "status": "unverified"
+    },
+    "a-spor": {
+      "status": "unverified"
+    },
+    "ht-spor": {
+      "status": "unverified"
+    },
+    "ntv": {
+      "status": "unverified"
+    },
+    "trt-haber": {
+      "status": "eligible",
+      "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
+    }
+  }
+}

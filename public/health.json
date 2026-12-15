@@ -1,0 +1,1288 @@
+{
+  "checked_at": "2026-12-15T22:09:10+00:00",
+  "origin": "Netherlands (local connection)",
+  "published": 20,
+  "validated": 20,
+  "retained": 0,
+  "channels": [
+    {
+      "id": "atv",
+      "name": "ATV",
+      "group": "Genel",
+      "official": "https://www.atv.com.tr/canli-yayin",
+      "notes": "The official ATV player directs viewers outside Türkiye to ATV Avrupa. Domestic ATV is omitted for the Netherlands.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": []
+    },
+    {
+      "id": "atv-avrupa",
+      "name": "ATV Avrupa",
+      "group": "Genel",
+      "official": "https://www.atvavrupa.tv/",
+      "notes": "ATV’s official international feed. CDN access is checked from the Netherlands.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://trkvz-live.ercdn.net/atvavrupahd/atvavrupahd.m3u8",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        },
+        {
+          "url": "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "show-tv",
+      "name": "Show TV",
+      "group": "Genel",
+      "official": "https://www.showtv.com.tr/canli-yayin",
+      "notes": "The official browser player uses expiring URLs. The exact V3 CDN URL lacks independently verified broadcaster provenance.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": []
+    },
+    {
+      "id": "trt-1",
+      "name": "TRT 1",
+      "group": "Genel",
+      "official": "https://www.trt1.com.tr/",
+      "notes": "Sports broadcasts and other licensed programmes may have territorial restrictions.",
+      "status": "validated",
+      "published_url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "baseline": "exact-url-preserved",
+      "attempts": [
+        {
+          "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 199,
+          "decoded_audio_samples": 178176
+        },
+        {
+          "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 199,
+          "decoded_audio_samples": 178176
+        }
+      ]
+    },
+    {
+      "id": "trt-2",
+      "name": "TRT 2",
+      "group": "Sinema ve Eğlence",
+      "official": "https://www.trt2.com.tr/",
+      "notes": "Culture, arts and films. Individual programmes may carry territorial restrictions.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "eligible-url-not-selected",
+      "attempts": [
+        {
+          "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        },
+        {
+          "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "kanal-d",
+      "name": "Kanal D",
+      "group": "Genel",
+      "official": "https://www.kanald.com.tr/canli-yayin",
+      "notes": "Domestic broadcaster feed. Programme rights may vary.",
+      "status": "validated",
+      "published_url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
+      "baseline": "exact-url-preserved",
+      "attempts": [
+        {
+          "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
+          "evidence": "https://www.kanald.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
+          "evidence": "https://www.kanald.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+          "evidence": "https://www.kanald.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+          "evidence": "https://www.kanald.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Baseline",
+            "width": 426,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "euro-d",
+      "name": "Euro D",
+      "group": "Genel",
+      "official": "https://eurod.kanald.com.tr/nerelerdeyiz",
+      "notes": "The broadcaster lists authorized distribution. A stable official public HLS endpoint remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": []
+    },
+    {
+      "id": "star-tv",
+      "name": "Star TV",
+      "group": "Genel",
+      "official": "https://www.startv.com.tr/canli-yayin",
+      "notes": "Official Doğuş and PuhuTV live player routes. Programme rights may vary.",
+      "status": "validated",
+      "published_url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+          "evidence": "https://player-live.dygdigital.com/js/build.js",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
+          "evidence": "https://player-live.dygdigital.com/js/build.js",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "euro-star",
+      "name": "Euro Star",
+      "group": "Genel",
+      "official": "https://www.eurostartv.com.tr/kunye",
+      "notes": "The broadcaster documents satellite distribution. A stable official public HLS endpoint remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "now",
+      "name": "NOW",
+      "group": "Genel",
+      "official": "https://www.nowtv.com.tr/canli-yayin",
+      "notes": "The official browser player uses expiring URLs. The exact V3 CDN URL lacks independently verified broadcaster provenance.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": []
+    },
+    {
+      "id": "kanal-7",
+      "name": "Kanal 7",
+      "group": "Genel",
+      "official": "https://www.kanal7.com/canli-yayin-iframe.php",
+      "notes": "Domestic broadcaster feed. Kanal 7 Avrupa is a separate international service.",
+      "status": "validated",
+      "published_url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
+          "evidence": "https://www.kanal7.com/canli-yayin-iframe.php",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8",
+          "evidence": "https://www.kanal7.com/canli-yayin-iframe.php",
+          "status": "network-error",
+          "detail": "entry manifest could not be fetched (URLError)"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2",
+      "group": "Genel",
+      "official": "https://www.atv.com.tr/a2tv/canli-yayin",
+      "notes": "The official desktop feed requires a direct access check. Exact V3 CDN provenance remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://trkvz.daioncdn.net/a2tv/a2tv.m3u8?ce=3&app=59363a60-be96-4f73-9eff-355d0ff2c758",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "tv2",
+      "name": "tv2 (Teve2)",
+      "group": "Genel",
+      "official": "https://www.tv2.com.tr/canli-yayin",
+      "notes": "The broadcaster now uses the tv2 brand.",
+      "status": "validated",
+      "published_url": "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
+          "evidence": "https://www.tv2.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://tv2.duhnet.tv/S2/HLS_LIVE/tv2np/playlist.m3u8",
+          "evidence": "https://www.tv2.com.tr/canli-yayin",
+          "status": "network-error",
+          "detail": "entry manifest could not be fetched (URLError)"
+        }
+      ]
+    },
+    {
+      "id": "kanal-23",
+      "name": "Kanal 23 Elazığ",
+      "group": "Genel",
+      "official": "https://www.artidijitalmedya.com/tv/kanal23/",
+      "notes": "Local Elazığ service via the broadcaster’s distribution partner.",
+      "status": "validated",
+      "published_url": "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8",
+      "baseline": "exact-url-preserved",
+      "attempts": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8",
+          "evidence": "https://www.artidijitalmedya.com/tv/kanal23/",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 98,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "show-turk",
+      "name": "Show Türk",
+      "group": "Genel",
+      "official": "https://www.showturk.com.tr/canli-yayin",
+      "notes": "International Turkish entertainment service.",
+      "status": "validated",
+      "published_url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
+          "evidence": "https://www.showturk.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 97,
+          "decoded_audio_samples": 190464
+        }
+      ]
+    },
+    {
+      "id": "kanal-7-avrupa",
+      "name": "Kanal 7 Avrupa",
+      "group": "Genel",
+      "official": "https://www.kanal7avrupa.com/canli-yayin-iframe-avrupa.php",
+      "notes": "Official international service for the European audience.",
+      "status": "validated",
+      "published_url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+          "evidence": "https://www.kanal7avrupa.com/canli-yayin-iframe-avrupa.php",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 94,
+          "decoded_audio_samples": 191488
+        }
+      ]
+    },
+    {
+      "id": "trt-turk",
+      "name": "TRT Türk",
+      "group": "Genel",
+      "official": "https://www.trtturk.com.tr/",
+      "notes": "International Turkish-language programming for viewers abroad.",
+      "status": "validated",
+      "published_url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 176128
+        }
+      ]
+    },
+    {
+      "id": "trt-spor",
+      "name": "TRT Spor",
+      "group": "Spor",
+      "official": "https://www.tabii.com/tr/watch/live/trtspor",
+      "notes": "Official TRT alternatives were checked. Match and event rights vary by territory.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=clean",
+          "evidence": "https://www.tabii.com/tr/watch/live/trtspor",
+          "status": "invalid-manifest",
+          "detail": "Response is not an HLS manifest"
+        },
+        {
+          "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/tr/watch/live/trtspor",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "trt-spor-yildiz",
+      "name": "TRT Spor Yıldız",
+      "group": "Spor",
+      "official": "https://www.tabii.com/tr/watch/live/trtspor-yildiz",
+      "notes": "Official TRT alternatives were checked. Media-segment access and sports rights vary by territory.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=clean",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "access-denied",
+          "detail": "media segment returned HTTP 403",
+          "http": 403
+        },
+        {
+          "url": "https://tv-trtspor2.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "a-spor",
+      "name": "A Spor",
+      "group": "Spor",
+      "official": "https://www.aspor.com.tr/video/canli-yayin",
+      "notes": "The official player feed must clear direct public playback. The working V3 route lacks independently verified authorization.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://trkvz.daioncdn.net/aspor/aspor.m3u8?ce=3&app=45f847c4-04e8-419a-a561-2ebf87084765",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "ht-spor",
+      "name": "HT Spor",
+      "group": "Spor",
+      "official": "https://www.htspor.com/canli-yayin",
+      "notes": "Public player manifests alone are insufficient. Host access must also succeed for the media segments.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+          "evidence": "https://www.htspor.com/canli-yayin",
+          "status": "authentication-required",
+          "detail": "media segment returned HTTP 401",
+          "http": 401
+        }
+      ]
+    },
+    {
+      "id": "sports-tv",
+      "name": "Sports TV",
+      "group": "Spor",
+      "official": "https://www.sportstv.com.tr/",
+      "notes": "The broadcaster site and candidate host failed TLS certificate verification. A usable official public HTTPS HLS feed remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "bein-sports-haber",
+      "name": "beIN Sports Haber",
+      "group": "Spor",
+      "official": "https://beinsports.com.tr/haber/bein-sportsun-dijital-evreni-genisliyor",
+      "notes": "The broadcaster routes live viewing to its official YouTube channel. A standalone public HLS endpoint remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "tivibu-spor",
+      "name": "Tivibu Spor",
+      "group": "Spor",
+      "official": "https://www.tivibu.com.tr/tff-ikinci-lig",
+      "notes": "Selected events may be free inside Tivibu GO. A stable public HLS feed for the television channel remains unconfirmed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "bi-kanal",
+      "name": "Bi Kanal",
+      "group": "Spor",
+      "official": "https://www.bikanal.com/canli-yayin",
+      "notes": "Official free live feed covering selected Turkish lower-league football and entertainment. Check match schedules and rights.",
+      "status": "validated",
+      "published_url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
+          "evidence": "https://www.bikanal.com/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 98,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "ntv",
+      "name": "NTV",
+      "group": "Haber",
+      "official": "https://www.ntv.com.tr/canli-yayin/ntv",
+      "notes": "PuhuTV lists a smart-TV feed. NTV also offers its official YouTube live player.",
+      "status": "validated",
+      "published_url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3",
+      "baseline": "source-unverified-or-restricted",
+      "attempts": [
+        {
+          "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3",
+          "evidence": "https://puhutv.com/ntv-canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694",
+          "evidence": "https://player-live.dygdigital.com/js/build.js",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "trt-haber",
+      "name": "TRT Haber",
+      "group": "Haber",
+      "official": "https://www.trthaber.com/canli-yayin-izle.html",
+      "notes": "The V3 720p URL is an advertised rendition in TRT Haber’s official HLS master.",
+      "status": "validated",
+      "published_url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8",
+      "baseline": "exact-url-preserved",
+      "attempts": [
+        {
+          "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8",
+          "evidence": "https://www.trthaber.com/canli-yayin-izle.html",
+          "status": "validated",
+          "manifest_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 176128
+        },
+        {
+          "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.trthaber.com/canli-yayin-izle.html",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 177152
+        }
+      ]
+    },
+    {
+      "id": "beyaz-tv",
+      "name": "Beyaz TV",
+      "group": "Genel",
+      "official": "https://www.beyaztv.com.tr/canli-yayin",
+      "notes": "The public Daion master lists an unsigned 720p TV rendition. Its station logo and on-air programme matched Beyaz TV’s public schedule.",
+      "status": "validated",
+      "published_url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8",
+          "evidence": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+          "status": "validated",
+          "manifest_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
+          "evidence": "https://www.beyaztv.com.tr/canli-yayin",
+          "status": "authentication-required",
+          "detail": "entry manifest returned HTTP 401",
+          "http": 401
+        }
+      ]
+    },
+    {
+      "id": "360-tv",
+      "name": "360 TV",
+      "group": "Genel",
+      "official": "https://www.tv360.com.tr/canli-yayin",
+      "notes": "Official broadcaster live feed.",
+      "status": "validated",
+      "published_url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+          "evidence": "https://www.tv360.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 854,
+            "height": 480,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "dmax",
+      "name": "DMAX",
+      "group": "Belgesel ve Yaşam",
+      "official": "https://www.dmax.com.tr/canli-izle",
+      "notes": "The official guest player showed a Turkey-only slate from the Netherlands. The public website remains the source for access and geographic terms.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "tlc",
+      "name": "TLC",
+      "group": "Belgesel ve Yaşam",
+      "official": "https://www.tlctv.com.tr/canli-izle",
+      "notes": "The official guest player showed a Turkey-only slate from the Netherlands. The public website remains the source for access and geographic terms.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": []
+    },
+    {
+      "id": "trt-belgesel",
+      "name": "TRT Belgesel",
+      "group": "Belgesel ve Yaşam",
+      "official": "https://www.trtbelgesel.com.tr/canli-yayin",
+      "notes": "The live page links to TRT’s platform. Content and geographic rights may vary.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "trt-cocuk",
+      "name": "TRT Çocuk",
+      "group": "Çocuk",
+      "official": "https://www.trtcocuk.net.tr/canli-yayin",
+      "notes": "Official TRT children’s channel.",
+      "status": "validated",
+      "published_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 176128
+        }
+      ]
+    },
+    {
+      "id": "minika-cocuk",
+      "name": "Minika Çocuk",
+      "group": "Çocuk",
+      "official": "https://www.minikacocuk.com.tr/webtv/canli-yayin",
+      "notes": "The official Turkuvaz desktop player advertises this feed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://trkvz.daioncdn.net/minikago_cocuk/minikago_cocuk.m3u8?app=web&ce=3",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "minika-go",
+      "name": "Minika GO",
+      "group": "Çocuk",
+      "official": "https://www.minikago.com.tr/webtv/canli-yayin",
+      "notes": "The official Turkuvaz desktop player advertises this feed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://trkvz.daioncdn.net/minikago/minikago.m3u8?app=web&ce=3",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    },
+    {
+      "id": "tv4",
+      "name": "TV4",
+      "group": "Sinema ve Eğlence",
+      "official": "https://www.tv4.com.tr/canli-yayin",
+      "notes": "Official entertainment feed from TürkMedya.",
+      "status": "validated",
+      "published_url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8",
+          "evidence": "https://www.tv4.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 854,
+            "height": 480,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
+        },
+        {
+          "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+          "evidence": "https://www.tv4.com.tr/canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 854,
+            "height": 480,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "cine1",
+      "name": "Cine1",
+      "group": "Sinema ve Eğlence",
+      "official": "https://www.cine1.com.tr/",
+      "notes": "Official live cinema feed. The master itself has a stable URL and handles its own per-play media sessions.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+          "evidence": "https://www.cine1.com.tr/",
+          "status": "ffmpeg-short-decode",
+          "detail": "Decoded media did not reach the playback sample threshold",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trt-muzik",
+      "name": "TRT Müzik",
+      "group": "Müzik",
+      "official": "https://www.trt.net.tr/corporate/television",
+      "notes": "Official Turkish music and entertainment channel.",
+      "status": "validated",
+      "published_url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 176128
+        }
+      ]
+    },
+    {
+      "id": "trt-genc",
+      "name": "TRT Genç",
+      "group": "Sinema ve Eğlence",
+      "official": "https://www.trt.net.tr/corporate/television",
+      "notes": "Official TRT youth channel from the public player catalogue.",
+      "status": "validated",
+      "published_url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 178176
+        }
+      ]
+    },
+    {
+      "id": "trt-diyanet-cocuk",
+      "name": "TRT Diyanet Çocuk",
+      "group": "Çocuk",
+      "official": "https://www.trt.net.tr/corporate/television",
+      "notes": "Official children’s channel from the public player catalogue.",
+      "status": "validated",
+      "published_url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+          "evidence": "https://www.tabii.com/watch/live/trt2",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 176128
+        }
+      ]
+    },
+    {
+      "id": "kral-pop-tv",
+      "name": "Kral Pop TV",
+      "group": "Müzik",
+      "official": "https://www.kralmuzik.com.tr/tv/kral-pop-tv",
+      "notes": "Turkish pop music live feed from the Doğuş broadcaster’s public player.",
+      "status": "validated",
+      "published_url": "https://dygvideo.dygdigital.com/live/hls/kralpophd",
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://dygvideo.dygdigital.com/live/hls/kralpophd",
+          "evidence": "https://puhutv.com/ntv-canli-yayin",
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 193536
+        }
+      ]
+    },
+    {
+      "id": "a-haber",
+      "name": "A Haber",
+      "group": "Haber",
+      "official": "https://www.ahaber.com.tr/canli-yayin",
+      "notes": "Official Turkuvaz public desktop feed.",
+      "status": "not-published",
+      "published_url": null,
+      "baseline": "outside-v3",
+      "attempts": [
+        {
+          "url": "https://trkvz.daioncdn.net/ahaber/ahaber.m3u8?app=web",
+          "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934",
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
+        }
+      ]
+    }
+  ],
+  "json_file": "health.json"
+}

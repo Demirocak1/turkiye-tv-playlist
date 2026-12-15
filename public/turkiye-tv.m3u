@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="trt-1" tvg-name="TRT 1" group-title="Genel",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="kanal-d" tvg-name="Kanal D" group-title="Genel",Kanal D
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 tvg-id="star-tv" tvg-name="Star TV" group-title="Genel",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
+#EXTINF:-1 tvg-id="kanal-7" tvg-name="Kanal 7" group-title="Genel",Kanal 7
+https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
+#EXTINF:-1 tvg-id="tv2" tvg-name="tv2 (Teve2)" group-title="Genel",tv2 (Teve2)
+https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
+#EXTINF:-1 tvg-id="kanal-23" tvg-name="Kanal 23 Elazığ" group-title="Genel",Kanal 23 Elazığ
+https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
+#EXTINF:-1 tvg-id="show-turk" tvg-name="Show Türk" group-title="Genel",Show Türk
+https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web
+#EXTINF:-1 tvg-id="kanal-7-avrupa" tvg-name="Kanal 7 Avrupa" group-title="Genel",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 tvg-id="trt-turk" tvg-name="TRT Türk" group-title="Genel",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="bi-kanal" tvg-name="Bi Kanal" group-title="Spor",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-id="ntv" tvg-name="NTV" group-title="Haber",NTV
+https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3
+#EXTINF:-1 tvg-id="trt-haber" tvg-name="TRT Haber" group-title="Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="beyaz-tv" tvg-name="Beyaz TV" group-title="Genel",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
+#EXTINF:-1 tvg-id="360-tv" tvg-name="360 TV" group-title="Genel",360 TV
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="trt-cocuk" tvg-name="TRT Çocuk" group-title="Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="tv4" tvg-name="TV4" group-title="Sinema ve Eğlence",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8
+#EXTINF:-1 tvg-id="trt-muzik" tvg-name="TRT Müzik" group-title="Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trt-genc" tvg-name="TRT Genç" group-title="Sinema ve Eğlence",TRT Genç
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trt-diyanet-cocuk" tvg-name="TRT Diyanet Çocuk" group-title="Çocuk",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="kral-pop-tv" tvg-name="Kral Pop TV" group-title="Müzik",Kral Pop TV
+https://dygvideo.dygdigital.com/live/hls/kralpophd

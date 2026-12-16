@@ -40,9 +40,16 @@ def load_catalog(path):
             raise ValueError(f"Excluded channel {name!r}")
         if not https_url(channel["official"]):
             raise ValueError(f"Expected an official HTTPS reference for {identity}")
+        if "watch_url" in channel and not https_url(channel["watch_url"]):
+            raise ValueError(f"Invalid official viewing link for {identity}")
+        candidates = channel.get("candidates", [])
+        if "preferred_url" in channel and not any(
+            candidate["url"] == channel["preferred_url"] for candidate in candidates
+        ):
+            raise ValueError(f"The preferred stream must be an approved candidate for {identity}")
         ids.add(identity)
         names.add(normalized)
-        for candidate in channel.get("candidates", []):
+        for candidate in candidates:
             url = candidate["url"]
             if not stable_url(url) or url in urls or not https_url(candidate["evidence"]):
                 raise ValueError(f"Invalid, duplicate or unproven stream candidate for {identity}")
@@ -79,25 +86,26 @@ def preferred_baseline(channels, source):
 def assess(channel, last, baseline, confirmed_nl, local_nl):
     candidates = channel.get("candidates", [])
     existing = last.get("url")
-    preferred = baseline.get("url")
+    preferred = channel.get("preferred_url")
+    v3_url = baseline.get("url")
+    programme_unverified = channel.get("programme_unverified", False)
     allowed = {candidate["url"] for candidate in candidates}
-    confirmed_nl = set(confirmed_nl) & allowed
+    confirmed_nl = set() if programme_unverified else set(confirmed_nl) & allowed
     ordered = sorted(candidates, key=lambda candidate: (
-        candidate["url"] != existing, candidate["url"] != preferred,
+        candidate["url"] != preferred, candidate["url"] != existing, candidate["url"] != v3_url,
     ))
     probes, passed = [], []
     for candidate in ordered:
         result = validate(candidate["url"])
+        if result["status"] == "ffmpeg-short-decode":
+            result = {"initial_status": result["status"], **validate(candidate["url"])}
         probes.append({**candidate, **result})
         if result["status"] == "validated":
             passed.append(candidate["url"])
-            if local_nl:
+            if local_nl and not programme_unverified:
                 confirmed_nl.add(candidate["url"])
-        if result["status"] in {"geo-restricted", "authentication-required", "payment-required"}:
-            # An explicit policy response stops this path. An independently documented
-            # public endpoint can still be checked unless the server identifies a geo block.
-            if result["status"] == "geo-restricted":
-                break
+        if result["status"] == "geo-restricted":
+            break
     capable = next((url for url in passed if url in confirmed_nl), None)
     selection = capable or (existing if existing in confirmed_nl else None)
     status = "not-published"
@@ -106,9 +114,9 @@ def assess(channel, last, baseline, confirmed_nl, local_nl):
     elif selection:
         status = "retained-last-known"
     elif passed:
-        status = "awaiting-netherlands-check"
-    if preferred:
-        baseline_status = "exact-url-preserved" if selection == preferred else "eligible-url-not-selected"
+        status = "awaiting-programme-check" if programme_unverified else "awaiting-netherlands-check"
+    if v3_url:
+        baseline_status = "exact-url-preserved" if selection == v3_url else "eligible-url-not-selected"
     elif baseline:
         baseline_status = "source-unverified-or-restricted"
     else:
@@ -116,6 +124,7 @@ def assess(channel, last, baseline, confirmed_nl, local_nl):
     return selection, sorted(confirmed_nl), {
         "id": channel["id"], "name": channel["name"], "group": channel["group"],
         "official": channel["official"], "notes": channel["notes"],
+        **({"watch_url": channel["watch_url"]} if "watch_url" in channel else {}),
         "status": status, "published_url": selection, "baseline": baseline_status,
         "attempts": probes,
     }
@@ -166,14 +175,17 @@ def render_report(report):
                     f" {video['height']}p {video['codec_name']}/{audio['codec_name']}, "
                     f"{attempt['segments_checked']} segments"
                 )
+            if attempt.get("initial_status") == "ffmpeg-short-decode":
+                summary += " · Rechecked after a short initial playback sample"
             attempts.append(
                 f'<li>{link(attempt["evidence"], "Source")} · '
                 f'{escape(attempt["status"])} {escape(summary.strip())}</li>'
             )
+        watch = f'<p>{link(entry["watch_url"], "Official browser or app")}</p>' if "watch_url" in entry else ""
         rows.append(
             f'<tr><th scope="row">{link(entry["official"], entry["name"])}</th>'
             f'<td>{escape(entry["status"])}</td><td>{escape(entry["notes"])}'
-            f'<br>V3 · {escape(entry["baseline"])}<ul>{"".join(attempts)}</ul></td></tr>'
+            f'{watch}<br>V3 · {escape(entry["baseline"])}<ul>{"".join(attempts)}</ul></td></tr>'
         )
     return f"""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

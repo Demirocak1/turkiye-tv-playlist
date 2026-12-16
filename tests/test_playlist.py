@@ -57,7 +57,11 @@ class ProbeTests(unittest.TestCase):
 
 class PublicationTests(unittest.TestCase):
     def test_catalogue_and_utf8_m3u(self):
-        self.assertIn("beyaz-tv", {entry["id"] for entry in maintain.load_catalog(maintain.ROOT / "channels.json")})
+        channels = {entry["id"]: entry for entry in maintain.load_catalog(maintain.ROOT / "channels.json")}
+        self.assertIn("beyaz-tv", channels)
+        self.assertIn("trt-kurdi", channels)
+        self.assertNotIn("atv-avrupa", channels)
+        self.assertEqual(channels["bein-sports-haber"]["candidates"], [])
         m3u = maintain.playlist([CHANNEL], {"test": {"url": URL}})
         self.assertEqual(m3u.splitlines()[0], "#EXTM3U")
         self.assertIn('group-title="Çocuk"', m3u)
@@ -74,6 +78,35 @@ class PublicationTests(unittest.TestCase):
         validate.side_effect = [{"status": "access-denied"}, {"status": "validated"}]
         selected, _, report = maintain.assess(CHANNEL, {"url": URL}, {}, [URL], False)
         self.assertEqual((selected, report["status"]), (URL, "retained-last-known"))
+
+    @patch.object(maintain, "validate", return_value={"status": "validated"})
+    def test_preferred_quality_replaces_old_link_after_dutch_validation(self, validate):
+        channel = {**CHANNEL, "preferred_url": BACKUP}
+        prior = {"url": URL}
+        baseline = {"url": URL}
+        runner_choice, _, _ = maintain.assess(channel, prior, baseline, [URL], False)
+        local_choice, verified, report = maintain.assess(channel, prior, baseline, [URL], True)
+        self.assertEqual(runner_choice, URL)
+        self.assertEqual(local_choice, BACKUP)
+        self.assertIn(BACKUP, verified)
+        self.assertEqual(report["baseline"], "eligible-url-not-selected")
+
+    @patch.object(maintain, "validate")
+    def test_short_live_sample_gets_a_second_full_check(self, validate):
+        channel = {**CHANNEL, "candidates": CHANNEL["candidates"][:1]}
+        validate.side_effect = [{"status": "ffmpeg-short-decode"}, {"status": "validated"}]
+        selected, _, report = maintain.assess(channel, {}, {}, [], True)
+        self.assertEqual(selected, URL)
+        self.assertEqual(report["attempts"][0]["initial_status"], "ffmpeg-short-decode")
+        self.assertEqual(validate.call_count, 2)
+
+    @patch.object(maintain, "validate", return_value={"status": "validated"})
+    def test_decodable_holding_screen_stays_off_playlist(self, validate):
+        channel = {**CHANNEL, "programme_unverified": True}
+        selected, verified, report = maintain.assess(channel, {}, {}, [], True)
+        self.assertIsNone(selected)
+        self.assertEqual(verified, [])
+        self.assertEqual(report["status"], "awaiting-programme-check")
 
     @patch.object(maintain, "validate", return_value={"status": "access-denied"})
     def test_failed_checks_preserve_m3u_bytes(self, validate):

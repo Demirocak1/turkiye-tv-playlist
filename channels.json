@@ -4,32 +4,16 @@
     "name": "ATV",
     "group": "Genel",
     "official": "https://www.atv.com.tr/canli-yayin",
-    "notes": "The official ATV player directs viewers outside Türkiye to ATV Avrupa. Domestic ATV is omitted for the Netherlands.",
-    "candidates": []
-  },
-  {
-    "id": "atv-avrupa",
-    "name": "ATV Avrupa",
-    "group": "Genel",
-    "official": "https://www.atvavrupa.tv/",
-    "notes": "ATV’s official international feed. CDN access is checked from the Netherlands.",
-    "candidates": [
-      {
-        "url": "https://trkvz-live.ercdn.net/atvavrupahd/atvavrupahd.m3u8",
-        "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934"
-      },
-      {
-        "url": "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8",
-        "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934"
-      }
-    ]
+    "notes": "This listing refers to the domestic ATV service. The broadcaster’s website selects its international feed outside Türkiye. ATV’s official YouTube channel offers a separate viewing option.",
+    "candidates": [],
+    "watch_url": "https://www.youtube.com/@atvturkiye/live"
   },
   {
     "id": "show-tv",
     "name": "Show TV",
     "group": "Genel",
     "official": "https://www.showtv.com.tr/canli-yayin",
-    "notes": "The official browser player uses expiring URLs. The exact V3 CDN URL lacks independently verified broadcaster provenance.",
+    "notes": "The official guest player showed real programming from the Netherlands using an expiring URL. The exact V3 CDN route lacks independent broadcaster provenance.",
     "candidates": []
   },
   {
@@ -37,8 +21,16 @@
     "name": "TRT 1",
     "group": "Genel",
     "official": "https://www.trt1.com.tr/",
-    "notes": "Sports broadcasts and other licensed programmes may have territorial restrictions.",
+    "notes": "A direct 720p H.264/AAC rendition is preferred for Toshiba playback trials. The V3 master and a lower resolution are verified alternatives. Programme rights may vary.",
     "candidates": [
+      {
+        "url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8",
+        "evidence": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "url": "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
+        "evidence": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+      },
       {
         "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
         "evidence": "https://www.tabii.com/watch/live/trt2"
@@ -47,24 +39,8 @@
         "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
         "evidence": "https://www.tabii.com/watch/live/trt2"
       }
-    ]
-  },
-  {
-    "id": "trt-2",
-    "name": "TRT 2",
-    "group": "Sinema ve Eğlence",
-    "official": "https://www.trt2.com.tr/",
-    "notes": "Culture, arts and films. Individual programmes may carry territorial restrictions.",
-    "candidates": [
-      {
-        "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
-        "evidence": "https://www.tabii.com/watch/live/trt2"
-      },
-      {
-        "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-        "evidence": "https://www.tabii.com/watch/live/trt2"
-      }
-    ]
+    ],
+    "preferred_url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8"
   },
   {
     "id": "kanal-d",
@@ -129,7 +105,7 @@
     "name": "NOW",
     "group": "Genel",
     "official": "https://www.nowtv.com.tr/canli-yayin",
-    "notes": "The official browser player uses expiring URLs. The exact V3 CDN URL lacks independently verified broadcaster provenance.",
+    "notes": "The official guest player showed real programming from the Netherlands. Both broadcaster routes used expiring top-level URLs. The broadcaster page is the viewing option.",
     "candidates": []
   },
   {
@@ -235,11 +211,94 @@
     ]
   },
   {
+    "id": "beyaz-tv",
+    "name": "Beyaz TV",
+    "group": "Genel",
+    "official": "https://www.beyaztv.com.tr/canli-yayin",
+    "notes": "The public Daion master lists unsigned 1080p and 720p renditions. Both decoded from the Netherlands. The public schedule includes feature films and Beyaz Futbol.",
+    "candidates": [
+      {
+        "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8",
+        "evidence": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
+      },
+      {
+        "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8",
+        "evidence": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
+      },
+      {
+        "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
+        "evidence": "https://www.beyaztv.com.tr/canli-yayin"
+      }
+    ],
+    "preferred_url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8"
+  },
+  {
+    "id": "360-tv",
+    "name": "360 TV",
+    "group": "Genel",
+    "official": "https://www.tv360.com.tr/canli-yayin",
+    "notes": "The broadcaster master advertises the 1080p rendition. The original adaptive feed remains available as a fallback.",
+    "candidates": [
+      {
+        "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8",
+        "evidence": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+      },
+      {
+        "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+        "evidence": "https://www.tv360.com.tr/canli-yayin"
+      }
+    ],
+    "preferred_url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8"
+  },
+  {
+    "id": "trt-kurdi",
+    "name": "TRT Kurdî (TRT 6)",
+    "group": "Genel",
+    "official": "https://trtkurdi.com.tr/zindi-tv",
+    "notes": "TRT’s Kurdish-language service originally launched as TRT 6.",
+    "candidates": [
+      {
+        "url": "https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8",
+        "evidence": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+        "evidence": "https://www.tabii.com/tr/watch/live/trtkurdi?trackId=150053"
+      }
+    ]
+  },
+  {
+    "id": "trt-avaz",
+    "name": "TRT Avaz",
+    "group": "Genel",
+    "official": "https://www.trtavaz.com.tr/canli-izle/",
+    "notes": "TRT’s culture and general programming for Turkic-speaking audiences.",
+    "candidates": [
+      {
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+        "evidence": "https://www.tabii.com/tr/watch/live/trtspor"
+      }
+    ]
+  },
+  {
+    "id": "kanal-b",
+    "name": "Kanal B",
+    "group": "Genel",
+    "official": "https://www.kanalb.com.tr/canli_yayin",
+    "notes": "Public cultural and general programming from the broadcaster’s live page.",
+    "candidates": [
+      {
+        "url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8",
+        "evidence": "https://www.kanalb.com.tr/canli_yayin"
+      }
+    ]
+  },
+  {
     "id": "trt-spor",
     "name": "TRT Spor",
     "group": "Spor",
     "official": "https://www.tabii.com/tr/watch/live/trtspor",
-    "notes": "Official TRT alternatives were checked. Match and event rights vary by territory.",
+    "notes": "The official live site reports regional restrictions, and both direct candidates failed Dutch validation. Selected content is available on TRT Spor's official YouTube channel.",
     "candidates": [
       {
         "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=clean",
@@ -249,7 +308,8 @@
         "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
         "evidence": "https://www.tabii.com/tr/watch/live/trtspor"
       }
-    ]
+    ],
+    "watch_url": "https://www.youtube.com/@trtspor/streams"
   },
   {
     "id": "trt-spor-yildiz",
@@ -273,26 +333,28 @@
     "name": "A Spor",
     "group": "Spor",
     "official": "https://www.aspor.com.tr/video/canli-yayin",
-    "notes": "The official player feed must clear direct public playback. The working V3 route lacks independently verified authorization.",
+    "notes": "The official direct stream denied access in Dutch tests. The broadcaster offers its official YouTube live feed with programme rights that may vary.",
     "candidates": [
       {
         "url": "https://trkvz.daioncdn.net/aspor/aspor.m3u8?ce=3&app=45f847c4-04e8-419a-a561-2ebf87084765",
         "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934"
       }
-    ]
+    ],
+    "watch_url": "https://www.youtube.com/watch?v=CxxA7eCcxUk"
   },
   {
     "id": "ht-spor",
     "name": "HT Spor",
     "group": "Spor",
     "official": "https://www.htspor.com/canli-yayin",
-    "notes": "Public player manifests alone are insufficient. Host access must also succeed for the media segments.",
+    "notes": "The official master sometimes decoded an on-air advertising break notice. Subsequent Dutch checks found HTTP 401 on media segments. Actual programme playback remains unverified.",
     "candidates": [
       {
         "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
         "evidence": "https://www.htspor.com/canli-yayin"
       }
-    ]
+    ],
+    "programme_unverified": true
   },
   {
     "id": "sports-tv",
@@ -306,9 +368,10 @@
     "id": "bein-sports-haber",
     "name": "beIN Sports Haber",
     "group": "Spor",
-    "official": "https://beinsports.com.tr/haber/bein-sportsun-dijital-evreni-genisliyor",
-    "notes": "The broadcaster routes live viewing to its official YouTube channel. A standalone public HLS endpoint remains unconfirmed.",
-    "candidates": []
+    "official": "https://beinsports.com.tr/canli-yayin",
+    "notes": "Free official YouTube feed verified live from the Netherlands. A permanent public HLS endpoint remains unconfirmed.",
+    "candidates": [],
+    "watch_url": "https://www.youtube.com/watch?v=i7UpPgxfZZ8"
   },
   {
     "id": "tivibu-spor",
@@ -323,13 +386,21 @@
     "name": "Bi Kanal",
     "group": "Spor",
     "official": "https://www.bikanal.com/canli-yayin",
-    "notes": "Official free live feed covering selected Turkish lower-league football and entertainment. Check match schedules and rights.",
+    "notes": "Free general entertainment and sports programming. Current 2. Lig and 3. Lig live rights are listed separately by TFF for Tivibu Spor and Yaay.",
     "candidates": [
       {
         "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
         "evidence": "https://www.bikanal.com/canli-yayin"
       }
     ]
+  },
+  {
+    "id": "bein-sports",
+    "name": "beIN SPORTS",
+    "group": "Spor",
+    "official": "https://digiturk.de/en/play/niederlande",
+    "notes": "The premium match channels, including beIN SPORTS 1, require a licensed subscription in the Netherlands.",
+    "candidates": []
   },
   {
     "id": "ntv",
@@ -366,32 +437,145 @@
     ]
   },
   {
-    "id": "beyaz-tv",
-    "name": "Beyaz TV",
-    "group": "Genel",
-    "official": "https://www.beyaztv.com.tr/canli-yayin",
-    "notes": "The public Daion master lists an unsigned 720p TV rendition. Its station logo and on-air programme matched Beyaz TV’s public schedule.",
+    "id": "a-haber",
+    "name": "A Haber",
+    "group": "Haber",
+    "official": "https://www.ahaber.com.tr/canli-yayin",
+    "notes": "Official Turkuvaz public desktop feed.",
     "candidates": [
       {
-        "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8",
-        "evidence": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
-      },
-      {
-        "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
-        "evidence": "https://www.beyaztv.com.tr/canli-yayin"
+        "url": "https://trkvz.daioncdn.net/ahaber/ahaber.m3u8?app=web",
+        "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934"
       }
     ]
   },
   {
-    "id": "360-tv",
-    "name": "360 TV",
-    "group": "Genel",
-    "official": "https://www.tv360.com.tr/canli-yayin",
-    "notes": "Official broadcaster live feed.",
+    "id": "haber-turk",
+    "name": "Habertürk",
+    "group": "Haber",
+    "official": "https://www.haberturk.com/canliyayin/",
+    "notes": "National news and current affairs via the broadcaster’s official player.",
     "candidates": [
       {
-        "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
-        "evidence": "https://www.tv360.com.tr/canli-yayin"
+        "url": "https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3",
+        "evidence": "https://www.haberturk.com/canliyayin/"
+      }
+    ]
+  },
+  {
+    "id": "kanal-24",
+    "name": "24 TV",
+    "group": "Haber",
+    "official": "https://www.yirmidort.tv/canli-yayin",
+    "notes": "National news service. The broadcaster’s live page embeds this source.",
+    "candidates": [
+      {
+        "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+        "evidence": "https://www.yirmidort.tv/canli-yayin"
+      }
+    ]
+  },
+  {
+    "id": "tgrt-haber",
+    "name": "TGRT Haber",
+    "group": "Haber",
+    "official": "https://www.tgrthaber.com/canli-yayin",
+    "notes": "National news service with a broadcaster-hosted public HLS stream.",
+    "candidates": [
+      {
+        "url": "https://canli.tgrthaber.com/tgrt.m3u8",
+        "evidence": "https://www.tgrthaber.com/canli-yayin"
+      }
+    ]
+  },
+  {
+    "id": "tvnet",
+    "name": "TVNET",
+    "group": "Haber",
+    "official": "https://www.tvnet.com.tr/canli-yayin",
+    "notes": "National news and current affairs. The official stream decoded at 1080p.",
+    "candidates": [
+      {
+        "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
+        "evidence": "https://www.tvnet.com.tr/canli-yayin"
+      }
+    ]
+  },
+  {
+    "id": "trt-2",
+    "name": "TRT 2",
+    "group": "Sinema ve Eğlence",
+    "official": "https://www.trt2.com.tr/",
+    "notes": "Turkish and international films alongside cultural programming. Direct V3 720p passed from the Netherlands after an earlier 403. Programme rights may vary.",
+    "candidates": [
+      {
+        "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
+        "evidence": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+        "evidence": "https://www.tabii.com/watch/live/trt2"
+      }
+    ]
+  },
+  {
+    "id": "tv4",
+    "name": "TV4",
+    "group": "Sinema ve Eğlence",
+    "official": "https://www.tv4.com.tr/canli-yayin",
+    "notes": "Official 1080p Turkish cinema and entertainment feed with a lower-bandwidth fallback.",
+    "candidates": [
+      {
+        "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8",
+        "evidence": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8"
+      },
+      {
+        "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8",
+        "evidence": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8"
+      },
+      {
+        "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+        "evidence": "https://www.tv4.com.tr/canli-yayin"
+      }
+    ],
+    "preferred_url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8"
+  },
+  {
+    "id": "cine1",
+    "name": "Cine1",
+    "group": "Sinema ve Eğlence",
+    "official": "https://www.cine1.com.tr/",
+    "notes": "Official cinema and general programming. The 1080p feed passed repeat Netherlands decoding but has also returned short playback samples. Availability may fluctuate.",
+    "candidates": [
+      {
+        "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+        "evidence": "https://www.cine1.com.tr/"
+      }
+    ]
+  },
+  {
+    "id": "trt-genc",
+    "name": "TRT Genç",
+    "group": "Sinema ve Eğlence",
+    "official": "https://www.trt.net.tr/corporate/television",
+    "notes": "Official TRT youth channel from the public player catalogue.",
+    "candidates": [
+      {
+        "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+        "evidence": "https://www.tabii.com/watch/live/trt2"
+      }
+    ]
+  },
+  {
+    "id": "tivi6",
+    "name": "Tivi6",
+    "group": "Sinema ve Eğlence",
+    "official": "https://www.artidijitalmedya.com/tv/tivi6/",
+    "notes": "General entertainment with feature-film blocks, carried by its distribution partner.",
+    "candidates": [
+      {
+        "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
+        "evidence": "https://www.artidijitalmedya.com/tv/tivi6/"
       }
     ]
   },
@@ -464,32 +648,15 @@
     ]
   },
   {
-    "id": "tv4",
-    "name": "TV4",
-    "group": "Sinema ve Eğlence",
-    "official": "https://www.tv4.com.tr/canli-yayin",
-    "notes": "Official entertainment feed from TürkMedya.",
+    "id": "trt-diyanet-cocuk",
+    "name": "TRT Diyanet Çocuk",
+    "group": "Çocuk",
+    "official": "https://www.trt.net.tr/corporate/television",
+    "notes": "Official children’s channel from the public player catalogue.",
     "candidates": [
       {
-        "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8",
-        "evidence": "https://www.tv4.com.tr/canli-yayin"
-      },
-      {
-        "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
-        "evidence": "https://www.tv4.com.tr/canli-yayin"
-      }
-    ]
-  },
-  {
-    "id": "cine1",
-    "name": "Cine1",
-    "group": "Sinema ve Eğlence",
-    "official": "https://www.cine1.com.tr/",
-    "notes": "Official live cinema feed. The master itself has a stable URL and handles its own per-play media sessions.",
-    "candidates": [
-      {
-        "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
-        "evidence": "https://www.cine1.com.tr/"
+        "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+        "evidence": "https://www.tabii.com/watch/live/trt2"
       }
     ]
   },
@@ -502,32 +669,6 @@
     "candidates": [
       {
         "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-        "evidence": "https://www.tabii.com/watch/live/trt2"
-      }
-    ]
-  },
-  {
-    "id": "trt-genc",
-    "name": "TRT Genç",
-    "group": "Sinema ve Eğlence",
-    "official": "https://www.trt.net.tr/corporate/television",
-    "notes": "Official TRT youth channel from the public player catalogue.",
-    "candidates": [
-      {
-        "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-        "evidence": "https://www.tabii.com/watch/live/trt2"
-      }
-    ]
-  },
-  {
-    "id": "trt-diyanet-cocuk",
-    "name": "TRT Diyanet Çocuk",
-    "group": "Çocuk",
-    "official": "https://www.trt.net.tr/corporate/television",
-    "notes": "Official children’s channel from the public player catalogue.",
-    "candidates": [
-      {
-        "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
         "evidence": "https://www.tabii.com/watch/live/trt2"
       }
     ]
@@ -546,15 +687,15 @@
     ]
   },
   {
-    "id": "a-haber",
-    "name": "A Haber",
-    "group": "Haber",
-    "official": "https://www.ahaber.com.tr/canli-yayin",
-    "notes": "Official Turkuvaz public desktop feed.",
+    "id": "power-tv",
+    "name": "Power TV",
+    "group": "Müzik",
+    "official": "https://www.powerapp.com.tr/tvs/power-tvs/powertv/",
+    "notes": "Power TV’s music channel, carried by its distribution partner.",
     "candidates": [
       {
-        "url": "https://trkvz.daioncdn.net/ahaber/ahaber.m3u8?app=web",
-        "evidence": "https://i.tmgrup.com.tr/videojs/js/tmdplayersetupv2.js?v=934"
+        "url": "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8",
+        "evidence": "https://www.artidijitalmedya.com/tv/powertv/"
       }
     ]
   }

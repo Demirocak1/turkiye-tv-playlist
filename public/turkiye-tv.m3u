@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="trt-1" tvg-name="TRT 1" group-title="Genel",TRT 1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="kanal-d" tvg-name="Kanal D" group-title="Genel",Kanal D
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
 #EXTINF:-1 tvg-id="star-tv" tvg-name="Star TV" group-title="Genel",Star TV
@@ -17,25 +17,45 @@ https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-id="trt-turk" tvg-name="TRT Türk" group-title="Genel",TRT Türk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="beyaz-tv" tvg-name="Beyaz TV" group-title="Genel",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+#EXTINF:-1 tvg-id="360-tv" tvg-name="360 TV" group-title="Genel",360 TV
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 tvg-id="trt-kurdi" tvg-name="TRT Kurdî (TRT 6)" group-title="Genel",TRT Kurdî (TRT 6)
+https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trt-avaz" tvg-name="TRT Avaz" group-title="Genel",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="kanal-b" tvg-name="Kanal B" group-title="Genel",Kanal B
+https://canli.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="bi-kanal" tvg-name="Bi Kanal" group-title="Spor",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-name="NTV" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3
 #EXTINF:-1 tvg-id="trt-haber" tvg-name="TRT Haber" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="beyaz-tv" tvg-name="Beyaz TV" group-title="Genel",Beyaz TV
-https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
-#EXTINF:-1 tvg-id="360-tv" tvg-name="360 TV" group-title="Genel",360 TV
-https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="trt-cocuk" tvg-name="TRT Çocuk" group-title="Çocuk",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="haber-turk" tvg-name="Habertürk" group-title="Haber",Habertürk
+https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
+#EXTINF:-1 tvg-id="kanal-24" tvg-name="24 TV" group-title="Haber",24 TV
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="tgrt-haber" tvg-name="TGRT Haber" group-title="Haber",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="tvnet" tvg-name="TVNET" group-title="Haber",TVNET
+https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
+#EXTINF:-1 tvg-id="trt-2" tvg-name="TRT 2" group-title="Sinema ve Eğlence",TRT 2
+https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="tv4" tvg-name="TV4" group-title="Sinema ve Eğlence",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8
-#EXTINF:-1 tvg-id="trt-muzik" tvg-name="TRT Müzik" group-title="Müzik",TRT Müzik
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-id="trt-genc" tvg-name="TRT Genç" group-title="Sinema ve Eğlence",TRT Genç
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="tivi6" tvg-name="Tivi6" group-title="Sinema ve Eğlence",Tivi6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 tvg-id="trt-cocuk" tvg-name="TRT Çocuk" group-title="Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trt-diyanet-cocuk" tvg-name="TRT Diyanet Çocuk" group-title="Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trt-muzik" tvg-name="TRT Müzik" group-title="Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="kral-pop-tv" tvg-name="Kral Pop TV" group-title="Müzik",Kral Pop TV
 https://dygvideo.dygdigital.com/live/hls/kralpophd
+#EXTINF:-1 tvg-id="power-tv" tvg-name="Power TV" group-title="Müzik",Power TV
+https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8

@@ -1,7 +1,7 @@
 {
   "selections": {
     "trt-1": {
-      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+      "url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8"
     },
     "kanal-d": {
       "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8"
@@ -27,6 +27,21 @@
     "trt-turk": {
       "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
     },
+    "beyaz-tv": {
+      "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8"
+    },
+    "360-tv": {
+      "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8"
+    },
+    "trt-kurdi": {
+      "url": "https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8"
+    },
+    "trt-avaz": {
+      "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+    },
+    "kanal-b": {
+      "url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8"
+    },
     "bi-kanal": {
       "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
     },
@@ -36,35 +51,52 @@
     "trt-haber": {
       "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
     },
-    "beyaz-tv": {
-      "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+    "haber-turk": {
+      "url": "https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3"
     },
-    "360-tv": {
-      "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    "kanal-24": {
+      "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
     },
-    "trt-cocuk": {
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    "tgrt-haber": {
+      "url": "https://canli.tgrthaber.com/tgrt.m3u8"
+    },
+    "tvnet": {
+      "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8"
+    },
+    "trt-2": {
+      "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8"
     },
     "tv4": {
-      "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8"
-    },
-    "trt-muzik": {
-      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+      "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8"
     },
     "trt-genc": {
       "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
     },
+    "tivi6": {
+      "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8"
+    },
+    "trt-cocuk": {
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    },
     "trt-diyanet-cocuk": {
       "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
     },
+    "trt-muzik": {
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+    },
     "kral-pop-tv": {
       "url": "https://dygvideo.dygdigital.com/live/hls/kralpophd"
+    },
+    "power-tv": {
+      "url": "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8"
     }
   },
   "netherlands_verified": {
     "trt-1": [
       "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
-      "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+      "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
+      "https://tv-trt1.medya.trt.com.tr/master_720.m3u8"
     ],
     "kanal-d": [
       "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
@@ -94,6 +126,24 @@
     "trt-turk": [
       "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
     ],
+    "beyaz-tv": [
+      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8",
+      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+    ],
+    "360-tv": [
+      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8"
+    ],
+    "trt-kurdi": [
+      "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+      "https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8"
+    ],
+    "trt-avaz": [
+      "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+    ],
+    "kanal-b": [
+      "https://canli.kanalb.tr/hls/kanalb/index.m3u8"
+    ],
     "bi-kanal": [
       "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
     ],
@@ -105,30 +155,47 @@
       "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
       "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
     ],
-    "beyaz-tv": [
-      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+    "haber-turk": [
+      "https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3"
     ],
-    "360-tv": [
-      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    "kanal-24": [
+      "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
     ],
-    "trt-cocuk": [
-      "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    "tgrt-haber": [
+      "https://canli.tgrthaber.com/tgrt.m3u8"
+    ],
+    "tvnet": [
+      "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8"
+    ],
+    "trt-2": [
+      "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "https://tv-trt2.medya.trt.com.tr/master_720.m3u8"
     ],
     "tv4": [
       "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+      "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8",
       "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8"
-    ],
-    "trt-muzik": [
-      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
     ],
     "trt-genc": [
       "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
     ],
+    "tivi6": [
+      "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8"
+    ],
+    "trt-cocuk": [
+      "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    ],
     "trt-diyanet-cocuk": [
       "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
     ],
+    "trt-muzik": [
+      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+    ],
     "kral-pop-tv": [
       "https://dygvideo.dygdigital.com/live/hls/kralpophd"
+    ],
+    "power-tv": [
+      "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8"
     ]
   },
   "baseline": {

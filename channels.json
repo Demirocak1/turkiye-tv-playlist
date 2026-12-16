@@ -4,9 +4,8 @@
     "name": "ATV",
     "group": "Genel",
     "official": "https://www.atv.com.tr/canli-yayin",
-    "notes": "This listing refers to the domestic ATV service. The broadcaster’s website selects its international feed outside Türkiye. ATV’s official YouTube channel offers a separate viewing option.",
-    "candidates": [],
-    "watch_url": "https://www.youtube.com/@atvturkiye/live"
+    "notes": "This listing refers to the domestic ATV service. In the Netherlands, the official web player selects ATV Avrupa and the official YouTube livestream showed the ATV Avrupa logo. The V3 stream decoded in 720p with the domestic ATV on-air logo, but a separate retest returned HTTP 502 and broadcaster authorization for that exact source remains unconfirmed. The alternate older playlist link returned HTTP 404.",
+    "candidates": []
   },
   {
     "id": "show-tv",
@@ -105,7 +104,7 @@
     "name": "NOW",
     "group": "Genel",
     "official": "https://www.nowtv.com.tr/canli-yayin",
-    "notes": "The official guest player showed real programming from the Netherlands. Both broadcaster routes used expiring top-level URLs. The broadcaster page is the viewing option.",
+    "notes": "The official guest player showed real programming from the Netherlands using expiring playback URLs. The V3 stream timed out in Dutch tests. The unsigned link from another older playlist returned HTTP 403. The broadcaster page is the viewing option.",
     "candidates": []
   },
   {

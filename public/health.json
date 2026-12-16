@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T18:28:22+00:00",
+  "checked_at": "2026-12-16T18:41:48+00:00",
   "origin": "GitHub-hosted runner (country unverified)",
   "published": 30,
-  "validated": 29,
-  "retained": 2,
+  "validated": 27,
+  "retained": 4,
   "channels": [
     {
       "id": "atv",
@@ -273,7 +273,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 194560
+          "decoded_audio_samples": 197632
         },
         {
           "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
@@ -296,7 +296,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 194560
+          "decoded_audio_samples": 197632
         }
       ]
     },
@@ -328,14 +328,15 @@
       "group": "Genel",
       "official": "https://www.kanal7.com/canli-yayin-iframe.php",
       "notes": "Domestic broadcaster feed. Kanal 7 Avrupa is a separate international service.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
       "baseline": "source-unverified-or-restricted",
       "attempts": [
         {
           "url": "https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
           "evidence": "https://www.kanal7.com/canli-yayin-iframe.php",
-          "status": "validated",
+          "status": "ffmpeg-failed",
+          "detail": "ffmpeg exited with code 183",
           "manifest_http": 200,
           "variant_http": 200,
           "segments_checked": 2,
@@ -351,9 +352,7 @@
             "profile": "LC",
             "channels": 2,
             "sample_rate": "48000"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 198656
+          }
         },
         {
           "url": "https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8",
@@ -453,8 +452,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -489,7 +488,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 196608
+          "decoded_audio_samples": 197632
         }
       ]
     },
@@ -678,7 +677,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         }
       ]
@@ -771,7 +770,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -806,7 +805,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 195584
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -965,8 +964,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 91,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 89,
+          "decoded_audio_samples": 194560
         }
       ]
     },
@@ -1011,8 +1010,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 197632
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694",
@@ -1034,8 +1033,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 197632
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 198656
         }
       ]
     },
@@ -1146,7 +1145,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 197632
+          "decoded_audio_samples": 198656
         }
       ]
     },
@@ -1234,7 +1233,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 196608
         }
       ]
@@ -1245,54 +1244,23 @@
       "group": "Sinema ve Eğlence",
       "official": "https://www.trt2.com.tr/",
       "notes": "Turkish and international films alongside cultural programming. Direct V3 720p passed from the Netherlands after an earlier 403. Programme rights may vary.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
       "baseline": "exact-url-preserved",
       "attempts": [
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
           "evidence": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-          "status": "validated",
-          "manifest_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "High",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "44100"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
         },
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
           "evidence": "https://www.tabii.com/watch/live/trt2",
-          "status": "validated",
-          "manifest_http": 200,
-          "variant_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "High",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "44100"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
         }
       ]
     },
@@ -1405,7 +1373,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 198,
+          "decoded_video_frames": 199,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1441,7 +1409,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1475,8 +1443,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
-          "decoded_audio_samples": 196608
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
         }
       ]
     },
@@ -1679,7 +1647,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 199680
+          "decoded_audio_samples": 202752
         }
       ]
     },

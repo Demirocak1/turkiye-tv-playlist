@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T06:13:14+00:00",
+  "checked_at": "2026-12-17T13:32:40+00:00",
   "origin": "GitHub-hosted runner (country unverified)",
   "published": 30,
   "validated": 28,
@@ -57,7 +57,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 200,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         },
         {
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
@@ -125,7 +125,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 200,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -437,8 +437,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 196608
+          "decoded_video_frames": 98,
+          "decoded_audio_samples": 193536
         }
       ]
     },
@@ -507,7 +507,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 96,
+          "decoded_video_frames": 95,
           "decoded_audio_samples": 196608
         }
       ]
@@ -697,7 +697,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         },
         {
           "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
@@ -720,7 +720,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -755,7 +755,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -765,32 +765,15 @@
       "group": "Genel",
       "official": "https://www.kanalb.com.tr/canli_yayin",
       "notes": "Public cultural and general programming from the broadcaster’s live page.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8",
           "evidence": "https://www.kanalb.com.tr/canli_yayin",
-          "status": "validated",
-          "manifest_http": 200,
-          "variant_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "Constrained Baseline",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "48000"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 196608
+          "status": "not-live",
+          "detail": "HLS media playlist is an ended broadcast or VOD"
         }
       ]
     },
@@ -965,8 +948,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 89,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 90,
+          "decoded_audio_samples": 194560
         }
       ]
     },
@@ -1145,8 +1128,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 197632
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 198656
         }
       ]
     },
@@ -1180,7 +1163,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1245,54 +1228,23 @@
       "group": "Sinema ve Eğlence",
       "official": "https://www.trt2.com.tr/",
       "notes": "Turkish and international films alongside cultural programming. Direct V3 720p passed from the Netherlands after an earlier 403. Programme rights may vary.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
       "baseline": "exact-url-preserved",
       "attempts": [
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
           "evidence": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-          "status": "validated",
-          "manifest_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "High",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "44100"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
         },
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
           "evidence": "https://www.tabii.com/watch/live/trt2",
-          "status": "validated",
-          "manifest_http": 200,
-          "variant_http": 200,
-          "segments_checked": 2,
-          "video": {
-            "codec_name": "h264",
-            "profile": "High",
-            "width": 1280,
-            "height": 720,
-            "pix_fmt": "yuv420p"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "profile": "LC",
-            "channels": 2,
-            "sample_rate": "44100"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "status": "access-denied",
+          "detail": "entry manifest returned HTTP 403",
+          "http": 403
         }
       ]
     },
@@ -1325,7 +1277,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         },
         {
@@ -1347,7 +1299,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         },
         {
@@ -1370,7 +1322,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1416,16 +1368,32 @@
       "group": "Sinema ve Eğlence",
       "official": "https://www.trt.net.tr/corporate/television",
       "notes": "Official TRT youth channel from the public player catalogue.",
-      "status": "retained-last-known",
+      "status": "validated",
       "published_url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
           "evidence": "https://www.tabii.com/watch/live/trt2",
-          "status": "access-denied",
-          "detail": "entry manifest returned HTTP 403",
-          "http": 403
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1459,7 +1427,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 98,
           "decoded_audio_samples": 196608
         }
       ]
@@ -1511,16 +1479,32 @@
       "group": "Çocuk",
       "official": "https://www.trtcocuk.net.tr/canli-yayin",
       "notes": "Official TRT children’s channel.",
-      "status": "retained-last-known",
+      "status": "validated",
       "published_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
           "evidence": "https://www.tabii.com/watch/live/trt2",
-          "status": "access-denied",
-          "detail": "entry manifest returned HTTP 403",
-          "http": 403
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1593,7 +1577,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },

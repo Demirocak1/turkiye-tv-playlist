@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-18T22:14:26+00:00",
+  "checked_at": "2026-12-19T05:30:33+00:00",
   "origin": "GitHub-hosted runner (country unverified)",
   "published": 30,
-  "validated": 26,
-  "retained": 6,
+  "validated": 27,
+  "retained": 5,
   "channels": [
     {
       "id": "atv",
@@ -448,16 +448,14 @@
       "group": "Genel",
       "official": "https://www.showturk.com.tr/canli-yayin",
       "notes": "International Turkish entertainment service.",
-      "status": "retained-last-known",
+      "status": "validated",
       "published_url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
           "evidence": "https://www.showturk.com.tr/canli-yayin",
-          "initial_status": "ffmpeg-short-decode",
-          "status": "ffmpeg-short-decode",
-          "detail": "Decoded media did not reach the playback sample threshold",
+          "status": "validated",
           "manifest_http": 200,
           "variant_http": 200,
           "segments_checked": 2,
@@ -473,7 +471,9 @@
             "profile": "LC",
             "channels": 2,
             "sample_rate": "48000"
-          }
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 194560
         }
       ]
     },
@@ -543,7 +543,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -599,7 +599,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 198656
+          "decoded_audio_samples": 199680
         },
         {
           "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
@@ -697,7 +697,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         },
         {
           "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
@@ -720,7 +720,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1357,7 +1357,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 199,
+          "decoded_video_frames": 198,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1411,8 +1411,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 196608
+          "decoded_video_frames": 98,
+          "decoded_audio_samples": 193536
         }
       ]
     },
@@ -1488,7 +1488,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1596,7 +1596,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         }
       ]
     },
@@ -1630,7 +1630,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 199680
         }
       ]
@@ -1665,8 +1665,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 196608
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 193536
         }
       ]
     }

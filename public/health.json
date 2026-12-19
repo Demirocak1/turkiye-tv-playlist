@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-19T05:30:33+00:00",
+  "checked_at": "2026-12-19T12:35:29+00:00",
   "origin": "GitHub-hosted runner (country unverified)",
   "published": 30,
-  "validated": 27,
-  "retained": 5,
+  "validated": 28,
+  "retained": 4,
   "channels": [
     {
       "id": "atv",
@@ -57,7 +57,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 200,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         },
         {
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
@@ -80,7 +80,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 200,
-          "decoded_audio_samples": 177152
+          "decoded_audio_samples": 178176
         },
         {
           "url": "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
@@ -159,7 +159,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 195584
+          "decoded_audio_samples": 196608
         },
         {
           "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
@@ -181,7 +181,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 195584
+          "decoded_audio_samples": 196608
         },
         {
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
@@ -227,7 +227,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 195584
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -437,8 +437,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 196608
         }
       ]
     },
@@ -448,14 +448,16 @@
       "group": "Genel",
       "official": "https://www.showturk.com.tr/canli-yayin",
       "notes": "International Turkish entertainment service.",
-      "status": "validated",
+      "status": "retained-last-known",
       "published_url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web",
           "evidence": "https://www.showturk.com.tr/canli-yayin",
-          "status": "validated",
+          "initial_status": "ffmpeg-short-decode",
+          "status": "ffmpeg-short-decode",
+          "detail": "Decoded media did not reach the playback sample threshold",
           "manifest_http": 200,
           "variant_http": 200,
           "segments_checked": 2,
@@ -471,9 +473,7 @@
             "profile": "LC",
             "channels": 2,
             "sample_rate": "48000"
-          },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 194560
+          }
         }
       ]
     },
@@ -577,7 +577,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 197632
+          "decoded_audio_samples": 196608
         },
         {
           "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8",
@@ -599,7 +599,7 @@
             "sample_rate": "48000"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 199680
+          "decoded_audio_samples": 198656
         },
         {
           "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3",
@@ -765,15 +765,32 @@
       "group": "Genel",
       "official": "https://www.kanalb.com.tr/canli_yayin",
       "notes": "Public cultural and general programming from the broadcaster’s live page.",
-      "status": "retained-last-known",
+      "status": "validated",
       "published_url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://canli.kanalb.tr/hls/kanalb/index.m3u8",
           "evidence": "https://www.kanalb.com.tr/canli_yayin",
-          "status": "not-live",
-          "detail": "HLS media playlist is an ended broadcast or VOD"
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "48000"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 195584
         }
       ]
     },
@@ -879,8 +896,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
-          "decoded_audio_samples": 198656
+          "decoded_video_frames": 99,
+          "decoded_audio_samples": 197632
         }
       ]
     },
@@ -948,7 +965,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1052,7 +1069,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         },
         {
           "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
@@ -1075,7 +1092,7 @@
             "sample_rate": "44100"
           },
           "decoded_video_frames": 100,
-          "decoded_audio_samples": 178176
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1163,7 +1180,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
+          "decoded_video_frames": 100,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1217,7 +1234,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 196608
         }
       ]
@@ -1277,7 +1294,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         },
         {
@@ -1368,16 +1385,32 @@
       "group": "Sinema ve Eğlence",
       "official": "https://www.trt.net.tr/corporate/television",
       "notes": "Official TRT youth channel from the public player catalogue.",
-      "status": "retained-last-known",
+      "status": "validated",
       "published_url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
       "baseline": "outside-v3",
       "attempts": [
         {
           "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
           "evidence": "https://www.tabii.com/watch/live/trt2",
-          "status": "access-denied",
-          "detail": "entry manifest returned HTTP 403",
-          "http": 403
+          "status": "validated",
+          "manifest_http": 200,
+          "variant_http": 200,
+          "segments_checked": 2,
+          "video": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "channels": 2,
+            "sample_rate": "44100"
+          },
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 177152
         }
       ]
     },
@@ -1411,7 +1444,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 98,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 193536
         }
       ]
@@ -1630,7 +1663,7 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 100,
+          "decoded_video_frames": 99,
           "decoded_audio_samples": 199680
         }
       ]
@@ -1665,8 +1698,8 @@
             "channels": 2,
             "sample_rate": "48000"
           },
-          "decoded_video_frames": 99,
-          "decoded_audio_samples": 193536
+          "decoded_video_frames": 100,
+          "decoded_audio_samples": 196608
         }
       ]
     }
